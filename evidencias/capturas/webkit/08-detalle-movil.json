@@ -1,0 +1,13 @@
+{
+  "motor": "webkit",
+  "version": "27.2",
+  "proyecto": "webkit",
+  "caso": "móvil mantiene navegación y opciones sin desbordamiento",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "fecha": "2026-11-30T22:42:24.283Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4178/#/destinos/cusco"
+}

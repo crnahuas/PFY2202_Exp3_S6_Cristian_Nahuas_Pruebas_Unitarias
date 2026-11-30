@@ -1,0 +1,13 @@
+{
+  "motor": "chromium",
+  "version": "159.0.8154.6",
+  "proyecto": "chromium",
+  "caso": "Resultados reales de Chromium, Firefox y WebKit",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-11-30T22:42:44.902Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "file:///Users/cristian/Documents/Duoc%20IX%20Periodo%20/Desarrollo%20Frontend/semana%206/evidencias/pruebas/playwright.html"
+}

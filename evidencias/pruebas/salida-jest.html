@@ -1,0 +1,66 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Salida real de ejecución de Jest</title>
+  <style>*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#152b37;font:16px/1.55 system-ui,sans-serif}main{max-width:1280px;margin:32px auto;padding:32px;background:white}h1{font-size:32px;margin:0 0 8px}h2{font-size:22px;margin-top:30px}.meta{color:#48616e}.ok{color:#145d37;font-weight:700}.metrics{display:flex;flex-wrap:wrap;gap:32px;padding:24px 0;border-block:1px solid #c9d6dd;margin:24px 0}.metrics strong{font-size:30px;display:block}.metrics span{color:#48616e}table{width:100%;border-collapse:collapse;margin:16px 0}th,td{border:1px solid #d1dce2;padding:10px 14px;text-align:left}th{background:#e9eff2}a{color:#236d84}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#132833;color:#eff8fc;padding:24px;font:13px/1.55 ui-monospace,monospace}@media(max-width:700px){main{padding:18px;margin:12px}.metrics{gap:20px}th,td{padding:8px}}</style>
+  <main><p class="meta">Rumbo · Informe de pruebas</p><h1>Salida real de ejecución de Jest</h1><p class="meta">Ejecución: 30 de noviembre de 2026 a las 7:41:08 p. m. · America/Santiago · Node v24.21.0</p><p>Transcripción de <code>evidencias/jest-salida.txt</code>, generada al ejecutar las pruebas de esta ejecución.</p><pre>$ npm run test:coverage -- --json --outputFile=evidencias/jest-resultados.json
+
+&gt; pfy2202-exp3-s6-cristian-nahuas-pruebas-unitarias@1.0.0 test:coverage
+&gt; jest --runInBand --coverage --json --outputFile=evidencias/jest-resultados.json
+
+------------------------|---------|----------|---------|---------|-------------------
+File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+------------------------|---------|----------|---------|---------|-------------------
+All files               |   93.88 |    90.87 |   93.57 |    95.6 |                   
+ src                    |   96.29 |      100 |   88.88 |     100 |                   
+  App.jsx               |     100 |      100 |     100 |     100 |                   
+  main.jsx              |   93.75 |      100 |   66.66 |     100 |                   
+ src/components         |   97.82 |    93.22 |   96.42 |   97.82 |                   
+  Brand.jsx             |     100 |      100 |     100 |     100 |                   
+  DestinationCard.jsx   |     100 |      100 |     100 |     100 |                   
+  EmptyState.jsx        |     100 |      100 |     100 |     100 |                   
+  FlightCard.jsx        |     100 |      100 |     100 |     100 |                   
+  HotelCard.jsx         |     100 |      100 |     100 |     100 |                   
+  Icon.jsx              |     100 |    66.66 |     100 |     100 | 99                
+  RequestState.jsx      |     100 |      100 |     100 |     100 |                   
+  ServiceControls.jsx   |       0 |       50 |       0 |       0 | 2                 
+  TravelImage.jsx       |     100 |    81.81 |     100 |     100 | 16-17             
+  TravelPlanner.jsx     |     100 |     90.9 |     100 |     100 | 62-63,99          
+  TripSummary.jsx       |     100 |      100 |     100 |     100 |                   
+ src/config             |     100 |      100 |     100 |     100 |                   
+  navigation.js         |     100 |      100 |     100 |     100 |                   
+ src/dev                |   76.47 |    76.92 |      80 |   85.71 |                   
+  ServiceControls.jsx   |      50 |    85.71 |      50 |   66.66 | 14                
+  useDemoScenario.js    |   84.61 |    66.66 |     100 |    90.9 | 22                
+ src/hooks              |   92.68 |    84.26 |   78.57 |   94.87 |                   
+  useDemoScenario.js    |   66.66 |       50 |       0 |     100 | 3                 
+  useDestinations.js    |   85.71 |    88.23 |     100 |   85.71 | 24                
+  usePageTitle.js       |     100 |      100 |     100 |     100 |                   
+  useResource.js        |     100 |    63.63 |     100 |     100 | 6-13              
+  useTravelOptions.js   |   95.65 |    88.13 |   71.42 |   95.45 | 49                
+ src/layout             |   91.66 |     87.5 |    87.5 |    91.3 |                   
+  Layout.jsx            |   91.66 |     87.5 |    87.5 |    91.3 | 28-29             
+ src/mocks              |   93.93 |     93.9 |     100 |   98.21 |                   
+  browser.js            |       0 |      100 |     100 |       0 | 3                 
+  data.js               |     100 |      100 |     100 |     100 |                   
+  handlers.js           |   90.62 |    87.87 |     100 |     100 | 8,18,51,62        
+  schema.js             |     100 |    96.29 |     100 |     100 | 22                
+ src/pages              |   91.95 |    88.23 |   94.28 |    92.5 |                   
+  DestinationDetail.jsx |     100 |    92.85 |     100 |     100 | 62                
+  Destinations.jsx      |   86.79 |     91.3 |    90.9 |    87.5 | 30-35,63          
+  Home.jsx              |     100 |     62.5 |     100 |     100 | 21-23             
+  HowToTravel.jsx       |     100 |      100 |     100 |     100 |                   
+  NotFound.jsx          |     100 |      100 |     100 |     100 |                   
+ src/services           |   98.14 |    96.38 |     100 |   97.95 |                   
+  api.js                |     100 |       92 |     100 |     100 | 9,13              
+  apollo.js             |     100 |      100 |     100 |     100 |                   
+  queryClient.js        |     100 |      100 |     100 |     100 |                   
+  validators.js         |   96.15 |    98.21 |     100 |   95.45 | 7                 
+ src/utils              |     100 |      100 |     100 |     100 |                   
+  format.js             |     100 |      100 |     100 |     100 |                   
+------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 9 passed, 9 total
+Tests:       97 passed, 97 total
+Snapshots:   0 total
+Time:        3.418 s, estimated 4 s
+Ran all test suites.
+Test results written to: evidencias/jest-resultados.json
+</pre></main></html>

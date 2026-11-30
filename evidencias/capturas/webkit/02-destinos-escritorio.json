@@ -1,0 +1,13 @@
+{
+  "motor": "webkit",
+  "version": "27.2",
+  "proyecto": "webkit",
+  "caso": "filtros, búsqueda e historial no repiten las consultas",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-11-30T22:42:12.619Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4178/#/destinos?source=prueba"
+}

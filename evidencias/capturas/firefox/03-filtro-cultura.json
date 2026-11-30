@@ -1,0 +1,13 @@
+{
+  "motor": "firefox",
+  "version": "159.0",
+  "proyecto": "firefox",
+  "caso": "filtros, búsqueda e historial no repiten las consultas",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-11-30T22:41:41.318Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4178/#/destinos?source=prueba&tipo=Cultura"
+}

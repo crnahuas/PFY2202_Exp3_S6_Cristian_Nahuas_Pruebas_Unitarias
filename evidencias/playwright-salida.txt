@@ -1,0 +1,49 @@
+$ /usr/local/bin/node node_modules/@playwright/test/cli.js test
+[WebServer] (node:34458) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:34480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:34502) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 29 tests using 1 worker
+
+(node:34503) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › tests/e2e/travel.spec.js:6:1 › inicio usa REST y el buscador conduce al destino (2.4s)
+  ✓   2 [chromium] › tests/e2e/travel.spec.js:34:1 › filtros, búsqueda e historial no repiten las consultas (2.9s)
+  ✓   3 [chromium] › tests/e2e/travel.spec.js:70:1 › REST y GraphQL entregan opciones coherentes y calculan el total (3.6s)
+  ✓   4 [chromium] › tests/e2e/travel.spec.js:123:1 › producción ignora simulación y un destino inexistente no consulta GraphQL (1.8s)
+  ✓   5 [chromium] › tests/e2e/travel.spec.js:149:1 › móvil mantiene navegación y opciones sin desbordamiento (3.2s)
+  ✓   6 [chromium] › tests/e2e/travel.spec.js:196:1 › rutas desconocidas y navegación por teclado conservan foco (314ms)
+  ✓   7 [chromium] › tests/e2e/travel.spec.js:224:1 › funciona bajo el subdirectorio de GitHub Pages (1.7s)
+  ✓   8 [chromium] › tests/e2e/travel.spec.js:255:1 › configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores (2.9s)
+  ✓   9 [chromium] › tests/e2e/travel.spec.js:295:1 › se adapta a pantallas pequeñas y tablet (2.1s)
+(node:34548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  10 [firefox] › tests/e2e/travel.spec.js:6:1 › inicio usa REST y el buscador conduce al destino (2.5s)
+  ✓  11 [firefox] › tests/e2e/travel.spec.js:34:1 › filtros, búsqueda e historial no repiten las consultas (2.4s)
+  ✓  12 [firefox] › tests/e2e/travel.spec.js:70:1 › REST y GraphQL entregan opciones coherentes y calculan el total (3.9s)
+  ✓  13 [firefox] › tests/e2e/travel.spec.js:123:1 › producción ignora simulación y un destino inexistente no consulta GraphQL (2.7s)
+  ✓  14 [firefox] › tests/e2e/travel.spec.js:149:1 › móvil mantiene navegación y opciones sin desbordamiento (3.2s)
+  ✓  15 [firefox] › tests/e2e/travel.spec.js:196:1 › rutas desconocidas y navegación por teclado conservan foco (348ms)
+  ✓  16 [firefox] › tests/e2e/travel.spec.js:224:1 › funciona bajo el subdirectorio de GitHub Pages (1.9s)
+  ✓  17 [firefox] › tests/e2e/travel.spec.js:255:1 › configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores (2.9s)
+  ✓  18 [firefox] › tests/e2e/travel.spec.js:295:1 › se adapta a pantallas pequeñas y tablet (2.2s)
+(node:34593) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  19 [webkit] › tests/e2e/travel.spec.js:6:1 › inicio usa REST y el buscador conduce al destino (2.5s)
+  ✓  20 [webkit] › tests/e2e/travel.spec.js:34:1 › filtros, búsqueda e historial no repiten las consultas (3.0s)
+  ✓  21 [webkit] › tests/e2e/travel.spec.js:70:1 › REST y GraphQL entregan opciones coherentes y calculan el total (3.8s)
+  ✓  22 [webkit] › tests/e2e/travel.spec.js:123:1 › producción ignora simulación y un destino inexistente no consulta GraphQL (2.8s)
+  ✓  23 [webkit] › tests/e2e/travel.spec.js:149:1 › móvil mantiene navegación y opciones sin desbordamiento (3.2s)
+  ✓  24 [webkit] › tests/e2e/travel.spec.js:196:1 › rutas desconocidas y navegación por teclado conservan foco (378ms)
+  ✓  25 [webkit] › tests/e2e/travel.spec.js:224:1 › funciona bajo el subdirectorio de GitHub Pages (2.2s)
+  ✓  26 [webkit] › tests/e2e/travel.spec.js:255:1 › configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores (3.0s)
+  ✓  27 [webkit] › tests/e2e/travel.spec.js:295:1 › se adapta a pantallas pequeñas y tablet (2.3s)
+(node:34620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  28 [desarrollo] › tests/e2e/development.spec.js:4:1 › REST muestra carga lenta, errores, vacío y recuperación (7.7s)
+  ✓  29 [desarrollo] › tests/e2e/development.spec.js:31:1 › GraphQL distingue error, datos parciales y vacío (4.0s)
+
+  29 passed (1.5m)

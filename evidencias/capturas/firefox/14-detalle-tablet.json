@@ -1,0 +1,13 @@
+{
+  "motor": "firefox",
+  "version": "159.0",
+  "proyecto": "firefox",
+  "caso": "se adapta a pantallas pequeñas y tablet",
+  "viewport": {
+    "width": 768,
+    "height": 950
+  },
+  "fecha": "2026-11-30T22:41:58.501Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4178/#/destinos/san-pedro"
+}

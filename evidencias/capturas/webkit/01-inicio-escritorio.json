@@ -1,0 +1,13 @@
+{
+  "motor": "webkit",
+  "version": "27.2",
+  "proyecto": "webkit",
+  "caso": "inicio usa REST y el buscador conduce al destino",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "fecha": "2026-11-30T22:42:10.520Z",
+  "zonaHoraria": "America/Santiago",
+  "url": "http://127.0.0.1:4178/"
+}

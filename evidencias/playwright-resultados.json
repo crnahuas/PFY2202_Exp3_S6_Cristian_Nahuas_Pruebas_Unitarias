@@ -1,0 +1,1273 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "./node_modules/@playwright/test/cli.js",
+      "test"
+    ],
+    "configFile": "./playwright.config.js",
+    "rootDir": "./tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "./tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "./tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "./tests/e2e",
+        "testIgnore": [
+          "**/development.spec.js"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desarrollo",
+        "name": "desarrollo",
+        "testDir": "./tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/development.spec.js"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "./tests/e2e",
+        "snapshotDir": "./tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4178",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "./tests/e2e",
+        "snapshotDir": "./tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4178",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "./tests/e2e",
+        "snapshotDir": "./tests/e2e",
+        "testIgnore": "**/development.spec.js",
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4178",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desarrollo",
+        "testDir": "./tests/e2e",
+        "snapshotDir": "./tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/development.spec.js",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5176",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desarrollo"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidencias/playwright-resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "travel.spec.js",
+      "file": "travel.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "inicio usa REST y el buscador conduce al destino",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2371,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:14.114Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-chromium/attachments/01-inicio-escritorio-014d89b0967f49be3942d2fef4c687970f62aa1d.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2511,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:35.706Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-firefox/attachments/01-inicio-escritorio-50c7a4bbc0f2f1facba717736d1e8cbd65b46c04.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:08.914Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "01-inicio-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-inicio-usa-REST-y-el-buscador-conduce-al-destino-webkit/attachments/01-inicio-escritorio-44ef85f9ccd85d0477952e7012ca4c2e1049cf9f.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-3c3091b3d340280acbd2",
+          "file": "travel.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "filtros, búsqueda e historial no repiten las consultas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2890,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:16.798Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-chromium/attachments/02-destinos-escritorio-6aa5ee54e3cdf5f41d57463cabd4328486180940.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-chromium/attachments/03-filtro-cultura-8076a5b164d6e5bb2d4af7e251120b1cb70022d3.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:38.991Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-firefox/attachments/02-destinos-escritorio-ebee30e571ef32a8fbaadc40228011209355e0fb.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-firefox/attachments/03-filtro-cultura-bdd341c84051b0f4fb7741bd76c1f33b5adbb4d5.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3012,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:11.606Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "02-destinos-escritorio",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-webkit/attachments/02-destinos-escritorio-816901724ebdacb172ebb3367ca44a9baaccd36c.png"
+                    },
+                    {
+                      "name": "03-filtro-cultura",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-filtros-búsqueda-e-historial-no-repiten-las-consultas-webkit/attachments/03-filtro-cultura-8e087876173bc3466ab076dedddc560a4e20e499.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-1f2ef64a0743fdf28423",
+          "file": "travel.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "REST y GraphQL entregan opciones coherentes y calculan el total",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3633,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:19.696Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-chromium/attachments/04-detalle-y-resumen-c0fc041ecef123123c0adf209118c00e4abc12ab.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3853,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:41.418Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-firefox/attachments/04-detalle-y-resumen-55093b9904c0b696850f34498d1e75dd5821857a.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3769,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:14.626Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "04-detalle-y-resumen",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-REST-y-GraphQL-entr-31f71-erentes-y-calculan-el-total-webkit/attachments/04-detalle-y-resumen-173080d71de59a47fb99e3dd61366a18d0a042ee.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-7afbfe77ee4e57ef1c13",
+          "file": "travel.spec.js",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "producción ignora simulación y un destino inexistente no consulta GraphQL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1821,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:23.336Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-chromium/attachments/05-destino-inexistente-34e0465c84f6696722cbef6e4d5534c2600cf580.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:45.276Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-firefox/attachments/05-destino-inexistente-d1fd507f6bb45aed0fff39ca1dab34aa60cd2a6b.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2755,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:18.400Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "05-destino-inexistente",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-producción-ignora-s-01601-istente-no-consulta-GraphQL-webkit/attachments/05-destino-inexistente-30d50833838571b8c02e089979c337aa014916f1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-0e742c19e5bd526f2c85",
+          "file": "travel.spec.js",
+          "line": 123,
+          "column": 1
+        },
+        {
+          "title": "móvil mantiene navegación y opciones sin desbordamiento",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3227,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:25.162Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/06-inicio-movil-9df9eaea7f2a7a1296d20ee84ba41400da0fa14e.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/07-destinos-movil-e70dcb9174f669ec2e580ccdbbafc1b880b37832.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-chromium/attachments/08-detalle-movil-8f7814a1f4c6f93ae62e7f6e61a2b15ccf6f44fd.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3183,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:47.999Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/06-inicio-movil-2bfa7081c6bf322fc87f9f536babe2b3830c26d3.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/07-destinos-movil-1b1a39952ba7775d9bd09306da98444d3d3a78a7.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-firefox/attachments/08-detalle-movil-d6aefe947ec7dc7ad057df3f7895b65e5af9dc46.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3177,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:21.160Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "06-inicio-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/06-inicio-movil-58ba61e59f433e251a8a7b72af08ee8dcf0586be.png"
+                    },
+                    {
+                      "name": "07-destinos-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/07-destinos-movil-2dab108e05c5bbbdafab7a157b1eba49742b80d0.png"
+                    },
+                    {
+                      "name": "08-detalle-movil",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-móvil-mantiene-nave-d197b-opciones-sin-desbordamiento-webkit/attachments/08-detalle-movil-c2e1c656d7475a533cd097299064b36bf7773bcf.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-c84977c096b8a428387c",
+          "file": "travel.spec.js",
+          "line": 149,
+          "column": 1
+        },
+        {
+          "title": "rutas desconocidas y navegación por teclado conservan foco",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 314,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:28.396Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 348,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:51.187Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 378,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:24.340Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-2d06701c5a09f01de17c",
+          "file": "travel.spec.js",
+          "line": 196,
+          "column": 1
+        },
+        {
+          "title": "funciona bajo el subdirectorio de GitHub Pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:28.717Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1893,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:51.538Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2204,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:24.723Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-562943657e61c92fa4e4",
+          "file": "travel.spec.js",
+          "line": 224,
+          "column": 1
+        },
+        {
+          "title": "configura la estadía y recalcula fechas y precio sin conservar selecciones anteriores",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2908,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:30.454Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-chromium/attachments/15-estadia-siete-noches-3019f8352d5d23c571b1904850fba6b2d77e0ba3.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2932,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:53.436Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-firefox/attachments/15-estadia-siete-noches-26b1e36e8dfb9c61b01be5047ab27d280ef3d917.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2958,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:26.932Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "15-estadia-siete-noches",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-configura-la-estadí-f09eb-rvar-selecciones-anteriores-webkit/attachments/15-estadia-siete-noches-47d1b1548c5258dfc79d64d065a5f79f526f7036.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-f1b0e1869eb1e26cd68e",
+          "file": "travel.spec.js",
+          "line": 255,
+          "column": 1
+        },
+        {
+          "title": "se adapta a pantallas pequeñas y tablet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2119,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:33.366Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-chromium/attachments/13-destinos-tablet-63abacb5e47fd7a6c01d861c52c50b48d77f6ac7.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-chromium/attachments/14-detalle-tablet-1d2e37d08f75d297c5c8c19c69fa21526aa6510c.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2223,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:41:56.372Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-firefox/attachments/13-destinos-tablet-68ddc3c290b71e13802d169973cfaab2aba8dc20.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-firefox/attachments/14-detalle-tablet-a0af883a683776c12a4c9d8a87ee53364982b454.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2255,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:29.895Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "13-destinos-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-webkit/attachments/13-destinos-tablet-0d40ecc5d358f35ffb630a5e73a1702f7fa783f8.png"
+                    },
+                    {
+                      "name": "14-detalle-tablet",
+                      "contentType": "image/png",
+                      "path": "./test-results/travel-se-adapta-a-pantallas-pequeñas-y-tablet-webkit/attachments/14-detalle-tablet-5433d3eb1cb3fa3f75f354df190292584d1410b4.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dbc5e30239bf2ae7dced-282c1860fe1f6cc60175",
+          "file": "travel.spec.js",
+          "line": 295,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "development.spec.js",
+      "file": "development.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "REST muestra carga lenta, errores, vacío y recuperación",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desarrollo",
+              "projectName": "desarrollo",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7731,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:32.407Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "09-carga-rest",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/09-carga-rest-4793a6fe988e432096d1ba157ed5f51e5e9f4daa.png"
+                    },
+                    {
+                      "name": "10-error-rest-500",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-500-81e00f88c91f11788d5dd68b401afa9c89203d2b.png"
+                    },
+                    {
+                      "name": "10-error-rest-404",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-404-7926bf760ef936cda82b51aa664c2858f08815c7.png"
+                    },
+                    {
+                      "name": "10-error-rest-network",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-REST-muestra-c-64929-rrores-vacío-y-recuperación-desarrollo/attachments/10-error-rest-network-de0bc25f9a11c19d4f5cf3b04e1e2323e321d037.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "18b37fc3d7de3aa10bf9-41c4c8badadc66af0cd1",
+          "file": "development.spec.js",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "GraphQL distingue error, datos parciales y vacío",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desarrollo",
+              "projectName": "desarrollo",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3975,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T22:42:40.411Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "11-error-graphql",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-GraphQL-distingue-error-datos-parciales-y-vacío-desarrollo/attachments/11-error-graphql-808210419df6cd4adf5a55c8624872ba6f60ead1.png"
+                    },
+                    {
+                      "name": "12-datos-parciales",
+                      "contentType": "image/png",
+                      "path": "./test-results/development-GraphQL-distingue-error-datos-parciales-y-vacío-desarrollo/attachments/12-datos-parciales-a92e60b9449fd51fa95c48149ec9d2768692bc7e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "18b37fc3d7de3aa10bf9-a037442ec16a221ea3b1",
+          "file": "development.spec.js",
+          "line": 31,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-30T22:41:12.779Z",
+    "duration": 91664.146,
+    "expected": 29,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
